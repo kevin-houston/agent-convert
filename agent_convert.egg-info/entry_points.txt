@@ -1,0 +1,2 @@
+[console_scripts]
+agent-convert = agent_convert.cli:main

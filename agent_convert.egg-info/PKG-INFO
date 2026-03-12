@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: agent-convert
+Version: 0.1.0
+Summary: Translate agent definitions between harness formats (Claude Code, Codex, OpenCode, Cursor, etc.)
+Requires-Python: >=3.11
+Requires-Dist: PyYAML>=6.0

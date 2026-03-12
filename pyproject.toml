@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-convert"
+version = "0.1.0"
+description = "Translate agent definitions between harness formats (Claude Code, Codex, OpenCode, Cursor, etc.)"
+requires-python = ">=3.11"
+dependencies = [
+    "PyYAML>=6.0",
+]
+
+[project.scripts]
+agent-convert = "agent_convert.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agent_convert*"]
